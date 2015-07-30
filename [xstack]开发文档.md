@@ -6,4 +6,5 @@ http请求->router->加载server->加载view->输出浏览器。
 
 1. 定义路由：
 
-      文件路径：/app/**router**/routerConf
+      > 文件路径：/app/**router**/routerConf
+      
