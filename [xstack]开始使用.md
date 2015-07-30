@@ -11,3 +11,7 @@ xstack是全栈开发框架，为全栈开发者集成环境、开发、编译�
 2. 安装fis环境：http://fis.baidu.com/fis3/docs/beginning/install.html。
 
 ##2、开发准备：
+
+1.克隆xstack代码到本地：`git clone https://github.com/dbxiao/xstack`
+2.进入到stack目录，执行`node app.js`
+3.打卡浏览器访问：127.0.0.1:18080
