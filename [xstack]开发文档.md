@@ -5,7 +5,6 @@ http请求->router->加载server->加载view->输出浏览器。
 
 #####    router模块作为xstack核心路由配置，帮助开发者快速进行相关路由配置和定义，我们需要认识它。我们没有把router作为插件形式放在项目之中，是为了方便开发者可以随意扩展和延伸。
 #####    router模块可以方便开发者通过域名快速定位server文件和模板文件，或者通过模板文件快速定位域名和server文件，
-#####    server文件<-->域名<-->模板文件
 
 
 1. 定义路由：
@@ -14,5 +13,7 @@ http请求->router->加载server->加载view->输出浏览器。
 
 1. 路由配置参数：
 
-      path：
+      path  ：域名path
+      server：后端server文件
+      view  ：前端模板文件
       
