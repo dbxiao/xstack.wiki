@@ -10,8 +10,8 @@ http请求->router->加载server->加载view->输出浏览器。
 
 1. 路由配置：
 
-      > {
-      >     'path' : /^\/$/gi
-      >     'view' : 'pc/home/page/index/index'
-      > }
+      `{`
+           `'path' : /^\/$/gi`
+           `'view' : 'pc/home/page/index/index'`
+      `}`
       
