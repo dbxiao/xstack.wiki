@@ -13,9 +13,11 @@ http请求->router->加载server->加载view->输出浏览器。
 
 1. 路由配置参数：
 
-      path  ：域名path
+      > path  ：/^\/$/gi                 //必填，访问url配置 ：域名path，不包括参数
 
-      server：后端server文件
+      > server：'product/home/home'      //选填，后端server文件
 
-      view  ：前端模板文件
+      > view  ：'pc/home/page/home/home' //选填，前端模板文件
+    
+    
       
