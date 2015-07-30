@@ -15,4 +15,5 @@ xstack是全栈开发框架，为全栈开发者集成环境、开发、编译�
 1. 克隆xstack代码到本地：`git clone https://github.com/dbxiao/xstack`。
 2. 进入到stack目录，执行`node app.js`。
 3. 打卡浏览器访问：127.0.0.1:18080。
-4. 当你看到hello world，恭喜你，环境已经ok，具体开发请参考API
+4. 当你看到Hello Wrold，恭喜你，环境已经ok，具体开发请参考API
+
